@@ -1,0 +1,218 @@
+html
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>《明日方舟：终末地》技术性测试安装</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 20px;
+            padding: 40px 30px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(10px);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            color: #ffcc00;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        }
+        
+        .subtitle {
+            font-size: 1.4rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .prize-image {
+            width: 200px;
+            height: 200px;
+            margin: 0 auto 30px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #ffcc00, #ff9900);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 0 30px rgba(255, 204, 0, 0.7);
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 20px rgba(255, 204, 0, 0.7); }
+            50% { transform: scale(1.05); box-shadow: 0 0 40px rgba(255, 204, 0, 0.9); }
+            100% { transform: scale(1); box-shadow: 0 0 20px rgba(255, 204, 0, 0.7); }
+        }
+        
+        .prize-image i {
+            font-size: 100px;
+            color: #fff;
+        }
+        
+        .description {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 15px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(to right, #ff9900, #ffcc00);
+            color: #1a1a2e;
+            padding: 16px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.3rem;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+            background: linear-gradient(to right, #ffcc00, #ff9900);
+        }
+        
+        .countdown {
+            font-size: 1.2rem;
+            margin-top: 30px;
+            opacity: 0.8;
+        }
+        
+        .hint {
+            margin-top: 40px;
+            font-size: 1rem;
+            opacity: 0.7;
+        }
+        
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .prize-image {
+                width: 150px;
+                height: 150px;
+            }
+            
+            .prize-image i {
+                font-size: 70px;
+            }
+            
+            .description {
+                font-size: 1rem;
+            }
+            
+            .container {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1>《明日方舟：终末地》全面测试</h1>
+        <p class="subtitle">点击下方按钮，加入《明日方舟：终末地》技术性测试！</p>
+        
+        <div class="prize-image">
+            <i class="fas fa-gift"></i>
+        </div>
+        
+        <p class="description">
+            恭喜！您被选中获得《明日方舟：终末地》技术性测试资格<br>
+            故事发生在数百年后的开荒星球“塔卫二”，分为被称作“文明环带”的人类聚居区与“开拓区”未开发地带 。玩家扮演隶属于“终末地工业”的管理员，在被系统唤醒后指挥干员团队执行战略任务，部署源石发动机与自动化生产线开拓荒原。核心玩法结合实时战斗与策略暂停机制，战斗中通过积累敌人失衡值触发破绽状态，搭配SP消耗技能与精准闪避机制实现策略对抗。基建系统采用工业点数驱动的自动化建造体系，支持滑索装置部署与无人机运输网络搭建。地图及场景设计融入箱庭探索元素，包含解谜与遗迹探索，部分区域支持垂直空间交互。<br>
+            点击下方按钮即可立即获取，开始您的奇妙旅程！
+        </p>
+        
+        <button class="btn" id="surpriseBtn">
+            <i class="fas fa-download"></i> PC端下载
+        </button>
+        
+        <div class="countdown" id="countdown">
+            页面将在 <span id="timer">3</span> 秒后自动跳转...
+        </div>
+        
+        <div class="hint">
+            * 请确保您的设备有足够的存储空间
+        </div>
+    </div>
+
+    <script>
+        // 设置目标网址 - 原神官方下载链接
+        const targetUrl = "https://ys-api.mihoyo.com/event/download_porter/link/ys_cn/official/pc_backup316";
+        
+        
+        let countdown = 3;
+        const timerElement = document.getElementById('timer');
+        const countdownElement = document.getElementById('countdown');
+        
+        const countdownInterval = setInterval(() => {
+            countdown--;
+            timerElement.textContent = countdown;
+            
+            if (countdown <= 0) {
+                clearInterval(countdownInterval);
+                window.location.href = targetUrl;
+            }
+        }, 1000);
+        
+        // 按钮点击事件
+        document.getElementById('surpriseBtn').addEventListener('click', function() {
+            clearInterval(countdownInterval);
+            window.location.href = targetUrl;
+        });
+        
+        // 添加一些视觉反馈
+        const btn = document.getElementById('surpriseBtn');
+        btn.addEventListener('mouseover', function() {
+            this.style.transform = 'scale(1.05)';
+        });
+        
+        btn.addEventListener('mouseout', function() {
+            this.style.transform = 'scale(1)';
+        });
+    </script>
+</body>
+</html>
